@@ -45,6 +45,7 @@ Only after passing the 2 votes can the release be finalised. This involves movin
 - basically same steps as if the Pekko vote fails
 
 # Complete the Release
+- add git tag, 'v1.0.0'
 - move the files from https://dist.apache.org/repos/dist/dev/incubator/pekko to https://dist.apache.org/repos/dist/release/incubator/pekko
 - if we have 'RC' in the file names, remove the RC bit - also do this within the SHA digest files
 - once this is committed to svn, you should receive an automated email (details to follow)
